@@ -131,6 +131,12 @@ show_column_numbers = true
 show_error_context = true
 pretty = true
 
+# newer packaging releases use Python 3.10+ syntax (match statements);
+# suppress errors from them rather than checking against the 3.9 target
+[[tool.mypy.overrides]]
+module = "packaging.*"
+ignore_errors = true
+
 # Start with these modules requiring full type coverage
 [[tool.mypy.overrides]]
 module = "vdi_client.*"
