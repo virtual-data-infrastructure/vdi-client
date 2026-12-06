@@ -19,7 +19,7 @@ Initialize EESSI, create a virtual environment using its compatibility-layer
 Python, and install the package:
 
 ```bash
-source /cvmfs/software.eessi.io/versions/2025.06/init/bash
+source /cvmfs/software.eessi.io/versions/2025.06/init/lmod/bash
 "${EESSI_EPREFIX}/usr/bin/python" -m venv ~/.venvs/vdi-client
 source ~/.venvs/vdi-client/bin/activate
 python -m pip install vdi-client
