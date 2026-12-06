@@ -22,7 +22,7 @@ wheel's platform tag, and the matching library is selected automatically when
   published wheels also support other documented EESSI versions.
 
   ```bash
-  source /cvmfs/software.eessi.io/versions/2025.06/init/bash
+  source /cvmfs/software.eessi.io/versions/2025.06/init/lmod/bash
   ```
 
 - A virtual environment created with the Python provided by the active EESSI

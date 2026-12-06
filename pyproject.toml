@@ -103,7 +103,7 @@ omit = [
 ]
 
 [tool.mypy]
-python_version = "3.9"
+python_version = "3.11"
 mypy_path = "."
 packages = ["vdi_client", "tests"]
 warn_return_any = true
